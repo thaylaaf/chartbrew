@@ -10,7 +10,7 @@ Abra `index.html` no navegador ou, nesta pasta, execute `python -m http.server 8
 
 - Confira o endereço do manual no GitHub. Substitua os dois links pelo endereço exato da Wiki da turma, se desejar.
 - Confirme o acesso seguro à demonstração e resolva qualquer alerta do navegador antes de divulgar o endereço.
-- Substitua os textos “Vídeo a publicar” por links dos vídeos quando estiverem disponíveis.
+- Os três vídeos estão incorporados por iframe; teste a reprodução por HTTP local ou na página publicada. Os links diretos do YouTube são alternativas caso a incorporação não funcione.
 - Não inclua senhas no HTML, CSS ou repositório público.
 
 ## Publicação
